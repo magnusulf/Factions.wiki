@@ -1,1 +1,0 @@
-Join the Discord to get Factions support, updates, and to report any bugs: https://discord.gg/jDb6Dnt
