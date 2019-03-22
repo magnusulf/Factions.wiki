@@ -1,5 +1,3 @@
-# Placeholders
-
 If you want to use placeholders and display the Faction name, power, roles or any other faction details on a scoreboard, you need to firstly make sure you have the spigot plugin **“PlaceholderAPI” **(https://www.spigotmc.org/resources/placeholderapi.6245/) downloaded. 
 
 Once you have that downloaded and loaded in your server, you can simply just use the following placeholders however you wish to: 
