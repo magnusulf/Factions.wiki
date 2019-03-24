@@ -36,8 +36,8 @@ Here is a list of all the Factions commands that currently can be used:
 **/f money balance [faction=you]** --> Show the amount of money your faction bank holds.                       
 **/f money deposit <amount> [faction=you]** --> Deposit money to your faction.                       
 **/f money withdraw <amount> [faction=you]** --> Withdraw money from your faction.       
-**/f money ff <amount> <faction> <faction>** --> Transfer money from a faction --> another faction. 
-**/f money fp <amount> <faction> <player>** --> Transfer money from the faction --> player.                                                      
+**/f money ff <amount> <faction> <faction>** --> Transfer money from a faction --> another faction.                                   
+**/f money fp <amount> <faction> <player>** --> Transfer money from the faction --> player.                                                                                        
 **/f money pf <amount> <player> <faction>** --> Transfer money from the player --> faction.                                                      
 **/f top <Topcategory> [page=1]** --> Show the top factions.                                                      
 **/f seeChunk,sc [active=toggle]** --> See the chunk that you are currently standing in.                                
