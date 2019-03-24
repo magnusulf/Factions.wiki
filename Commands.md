@@ -53,10 +53,10 @@ Here is a list of all the Factions commands that currently can be used:
 **/f unstuck** --> Teleport to the nearest Wilderness area.                                                    
 
 ## Admin
-**/f override,admin [on/off=flip]** --> enable override mode                                                  
-**/f disband [faction=you]** --> disband faction                                                              
-**/f powerBoost** --> manage powerboost                                                                          
-**/f setpower,sp** --> set power                                                                             
-**/f config** --> edit config                                                                                   
-**/f clean** --> clean the factions database                                                         
-**/f v,version** --> display plugin version                                                             
+**/f override,admin [on/off=flip]** --> Enable the admin override mode.                                                  
+**/f disband [faction=you]** --> Disband an existing faction.                                                              
+**/f powerBoost** --> Manage powerboosts.                                                                          
+**/f setpower,sp** --> Set a faction's power.                                                                            
+**/f config** --> Edit a faction configuration.                                                                                 
+**/f clean** --> Clean the factions database.                                                         
+**/f v,version** --> Displays the Factions plugin version that your server is currently running on.                                                            
