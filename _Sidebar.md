@@ -6,5 +6,6 @@
 ### **5) [Support](https://github.com/magnusulf/Factions/wiki#support)**                    
 
 # Commands
+### **1) [Commands List](https://github.com/magnusulf/Factions/wiki/Commands#player)
      
 
