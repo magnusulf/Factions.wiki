@@ -9,5 +9,5 @@
 #### **1) [Commands List](https://github.com/magnusulf/Factions/wiki/Commands#player)**                      
 
 # Integrations              
-#### **1) [PlaceholderAPI](https://github.com/magnusulf/Factions/wiki/PlaceholderAPI integration)**
+#### **1) [PlaceholderAPI](https://github.com/magnusulf/Factions/wiki/PlaceholderAPI-integration)**
 
