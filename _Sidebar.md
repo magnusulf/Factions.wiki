@@ -6,6 +6,8 @@
 #### **5) [Support](https://github.com/magnusulf/Factions/wiki#support)**                    
 
 # Commands
-#### **1) [Commands List](https://github.com/magnusulf/Factions/wiki/Commands#player)**                     
-     
+#### **1) [Commands List](https://github.com/magnusulf/Factions/wiki/Commands#player)**                      
+
+# Integrations              
+#### **1) [PlaceholderAPI](https://github.com/magnusulf/Factions/wiki/PlaceholderAPI integration)
 
